@@ -1,0 +1,1 @@
+1. Denning, Dorothy E., and Peter J. Denning. "The tracker: A threat to statistical database security." ACM Transactions on Database Systems (TODS) 4.1 (1979): 76-96.
